@@ -1,0 +1,6 @@
+{
+  "name": "My Fitness",
+  "description": "Professional V-Taper body recomposition, progressive overload workout tracker, auto-switching macro diet planner, and body metrics logger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
